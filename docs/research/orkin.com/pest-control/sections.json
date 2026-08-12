@@ -1,0 +1,245 @@
+[
+ {
+  "__typename": "ContentBlock",
+  "sys": {
+   "id": "3fcxDrCSsZpjeA3ytqEn8I",
+   "__typename": "Sys"
+  },
+  "cta": null,
+  "contentTabsCollection": {
+   "items": [],
+   "__typename": "ContentBlockContentTabsCollection"
+  },
+  "eyebrow": "Pest Problem? We Can Help.",
+  "headline": "Targeted Treatments for the Most Common Household Pests",
+  "descriptionText": null,
+  "theme": "grey",
+  "contentRich": {
+   "json": {
+    "data": {},
+    "content": [
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "Don't let pests take over your home",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "heading-4"
+     },
+     {
+      "data": {},
+      "content": [
+       {
+        "data": {},
+        "marks": [],
+        "value": "With award-winning training and advanced technology, your Orkin specialist will look for conditions that invite pests and then tackle current infestations.",
+        "nodeType": "text"
+       }
+      ],
+      "nodeType": "paragraph"
+     }
+    ],
+    "nodeType": "document"
+   },
+   "__typename": "ContentBlockContentRich",
+   "links": {
+    "__typename": "ContentBlockContentRichLinks",
+    "assets": {
+     "__typename": "ContentBlockContentRichAssets",
+     "block": [],
+     "hyperlink": []
+    },
+    "entries": {
+     "__typename": "ContentBlockContentRichEntries",
+     "block": [],
+     "inline": [],
+     "hyperlink": []
+    }
+   }
+  }
+ },
+ {
+  "__typename": "GridSection"
+ },
+ {
+  "__typename": "SectionContentColumns"
+ },
+ {
+  "__typename": "GridSection"
+ },
+ {
+  "__typename": "SectionOrkinGuarantee"
+ },
+ {
+  "__typename": "QandAList",
+  "sys": {
+   "id": "8fy3oGvIHyLbjwU5S82px",
+   "__typename": "Sys"
+  },
+  "headline": "Frequently Asked Questions",
+  "listStyle": "accordion",
+  "theme": "dark",
+  "outerTheme": null,
+  "ctaText": null,
+  "ctaLink": null,
+  "questionsCollection": {
+   "__typename": "QandAListQuestionsCollection",
+   "items": [
+    {
+     "__typename": "QandA",
+     "answer": {
+      "json": {
+       "nodeType": "document",
+       "data": {},
+       "content": [
+        {
+         "nodeType": "paragraph",
+         "content": [
+          {
+           "nodeType": "text",
+           "value": "Orkin’s goal is to give each customer a customized plan that that takes the home, problem, and surrounding environment into consideration. In short, prices will vary based on the infestation. \n\nContact your local Orkin Pest Control Branch office for a quote.",
+           "marks": [],
+           "data": {}
+          }
+         ],
+         "data": {}
+        }
+       ]
+      },
+      "__typename": "QandAAnswer"
+     },
+     "question": "How much is an Orkin home inspection?",
+     "isCollapsed": null
+    },
+    {
+     "__typename": "QandA",
+     "answer": {
+      "json": {
+       "nodeType": "document",
+       "data": {},
+       "content": [
+        {
+         "nodeType": "paragraph",
+         "data": {},
+         "content": [
+          {
+           "nodeType": "text",
+           "value": "Orkin does not give free inspections, but you can get a quote from Orkin with no obligation.\n\nCall ",
+           "marks": [],
+           "data": {}
+          },
+          {
+           "nodeType": "hyperlink",
+           "data": {
+            "uri": "tel:8778195061"
+           },
+           "content": [
+            {
+             "nodeType": "text",
+             "value": "877-819-5061",
+             "marks": [],
+             "data": {}
+            }
+           ]
+          },
+          {
+           "nodeType": "text",
+           "value": ", and a team member will be in touch with quotes as soon as possible. ",
+           "marks": [],
+           "data": {}
+          }
+         ]
+        }
+       ]
+      },
+      "__typename": "QandAAnswer"
+     },
+     "question": "Does Orkin give free inspections?",
+     "isCollapsed": null
+    },
+    {
+     "__typename": "QandA",
+     "answer": {
+      "json": {
+       "nodeType": "document",
+       "data": {},
+       "content": [
+        {
+         "nodeType": "paragraph",
+         "content": [
+          {
+           "nodeType": "text",
+           "value": "Pest control varies by the degree of infestation plus its surrounding environment, so it's best to contact your local Orkin Pest Control Branch office for pricing. \n\nYour local office will be familiar with the landscape and can consider your unique pricing needs. ",
+           "marks": [],
+           "data": {}
+          }
+         ],
+         "data": {}
+        }
+       ]
+      },
+      "__typename": "QandAAnswer"
+     },
+     "question": "How much does pest control cost?",
+     "isCollapsed": null
+    },
+    {
+     "__typename": "QandA",
+     "answer": {
+      "json": {
+       "nodeType": "document",
+       "data": {},
+       "content": [
+        {
+         "nodeType": "paragraph",
+         "content": [
+          {
+           "nodeType": "text",
+           "value": "Yes, it is normal (and even good news!) to see dead bugs showing up several days after treatment. That means the pest control is working.",
+           "marks": [],
+           "data": {}
+          }
+         ],
+         "data": {}
+        }
+       ]
+      },
+      "__typename": "QandAAnswer"
+     },
+     "question": "Why are there dead bugs after pest treatment?",
+     "isCollapsed": null
+    },
+    {
+     "__typename": "QandA",
+     "answer": {
+      "json": {
+       "nodeType": "document",
+       "data": {},
+       "content": [
+        {
+         "nodeType": "paragraph",
+         "content": [
+          {
+           "nodeType": "text",
+           "value": "Bed bug treatments are very involved and often involve a variety of treatment products.\n\nAn Orkin bed bug specialist will conduct a thorough inspection of your home, and then provide a customized solution for your problem. \n\nDepending on your unique situation, bed bug control can include conventional treatments with pesticides or heat treatments.",
+           "marks": [],
+           "data": {}
+          }
+         ],
+         "data": {}
+        }
+       ]
+      },
+      "__typename": "QandAAnswer"
+     },
+     "question": "How does Orkin treat bed bugs?",
+     "isCollapsed": null
+    }
+   ]
+  }
+ }
+]

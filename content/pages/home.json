@@ -1,0 +1,169 @@
+{
+  "hero": {
+    "headingPrefix": "The best in",
+    "rotatingWords": [
+      "Pests.",
+      "Termites.",
+      "Ants.",
+      "Mosquitoes.",
+      "Cockroaches.",
+      "Bed Bugs.",
+      "Flies.",
+      "Rodents."
+    ],
+    "subline": "The VectorX Pros.",
+    "slides": [
+      {
+        "src": "/images/hero-termite.webp",
+        "alt": "A VectorX specialist inspecting for termites in a customer's front yard"
+      },
+      {
+        "src": "/images/hero-rodent.webp",
+        "alt": "A VectorX specialist inspecting for rodents with a flashlight in a basement"
+      },
+      {
+        "src": "/images/hero-greeting.webp",
+        "alt": "A VectorX specialist greeting a customer at her front door"
+      }
+    ],
+    "quoteCard": {
+      "title": "Get a personalized quote today.",
+      "placeholder": "ENTER YOUR ZIP CODE",
+      "buttonLabel": "Get a Free Quote",
+      "callPrefix": "or call"
+    }
+  },
+  "findBranch": {
+    "heading": "Find Pest Control Near Me",
+    "textBeforePhone": "VectorX specialists are experts in your local pests because they live and work where you do. Call",
+    "textAfterPhone": "or search based on your ZIP code for an exterminator near you.",
+    "placeholder": "ENTER YOUR ZIP CODE",
+    "buttonLabel": "Search"
+  },
+  "promo": {
+    "heading": "Save $75 on Pest Control and Prevention",
+    "bodyBefore": "Have a pest problem? Save $75 on your first recurring pest control service today with code",
+    "code": "APPLY75",
+    "bodyAfter": ".",
+    "cta": { "label": "Get a Free Quote", "href": "/contact" },
+    "image": "/images/promo-truck.webp",
+    "imageAlt": "VectorX service truck",
+    "badgeImage": "/images/promo-roach.png",
+    "badgeAlt": "Cockroach illustration"
+  },
+  "account": {
+    "eyebrow": "VectorX My Account",
+    "heading": "Already a Customer?",
+    "primaryCta": { "label": "Login to Your Account", "href": "/my-account" },
+    "secondaryCta": { "label": "Create an Account", "href": "/create-account" },
+    "body": "Create an online account for instant access to invoices, secure online payments and to reschedule appointments without picking up the phone.",
+    "features": [
+      "Schedule Service Online",
+      "View and Pay Your Bill",
+      "Get Real Time Service Updates",
+      "Request a Touch Up Appointment",
+      "Download Service Reports",
+      "Manage AutoPay"
+    ]
+  },
+  "servicesIntro": {
+    "eyebrow": "Our Services",
+    "heading": "Specialized Prevention and Targeted Plan of Attack",
+    "subheading": "Experienced specialists solving pest problems.",
+    "body": "Our service combines advanced technology and proven methods. This means your customized plan is designed to get pests out of your home and keep them out year-round."
+  },
+  "services": [
+    {
+      "eyebrow": "Pest Problem? We can help.",
+      "headline": "Targeted Pest Control",
+      "description": "Laser-focused pest treatments using industry-leading technology rid your home of pests quickly and effectively.",
+      "image": "/images/service-targeted.webp",
+      "imageAlt": "VectorX specialists",
+      "cta": { "label": "Get Pest Control", "href": "/pest-control" }
+    },
+    {
+      "eyebrow": "Seasonal Pest Protection",
+      "headline": "Mosquito Control",
+      "description": "Take back your yard. Our seasonal mosquito control service targets where mosquitoes breed around your home.",
+      "image": "/images/service-mosquito.webp",
+      "imageAlt": "Mosquito illustration",
+      "cta": { "label": "Get Mosquito Control", "href": "/pest-control/mosquitoes" }
+    },
+    {
+      "eyebrow": "Keep Your Home Pest Free All Year-Round",
+      "headline": "Preventative Pest Control",
+      "description": "Our proactive prevention services keep your home safe from invasion across all seasons and all homes.",
+      "image": "/images/service-seasons.png",
+      "imageAlt": "Seasons of pest protection",
+      "cta": { "label": "Get Pest Prevention", "href": "/home-services/seasonal-protection" }
+    },
+    {
+      "eyebrow": "Spotted tubing? We can help.",
+      "headline": "Termite Control",
+      "description": "Tailored to fit the unique needs of your home, our safe and comprehensive termite treatments stop pests.",
+      "image": "/images/service-termite.png",
+      "imageAlt": "Drywood termite illustration",
+      "cta": { "label": "Get Termite Control", "href": "/termite-control" }
+    },
+    {
+      "eyebrow": "VectorX Home Services",
+      "headline": "Full Property Protection",
+      "description": "Protect your home inside and out. Our home improvement services include full-property coverage that helps prevent pest infestations and common homeowner issues.",
+      "image": "/images/service-home.webp",
+      "imageAlt": "Home illustration with guarantee badge",
+      "cta": { "label": "Find Home Services", "href": "/home-services" }
+    }
+  ],
+  "guarantee": {
+    "image": "/images/orkin-guarantee.png",
+    "imageAlt": "VectorX guarantee badge",
+    "eyebrow": "The VectorX Guarantee",
+    "heading": "We're not happy, until you're happy.",
+    "bodyBefore": "With off-schedule return visits and a",
+    "highlight": "30-day money back guarantee",
+    "bodyAfter": ", keeping your home safe and giving you peace of mind is what we do best."
+  },
+  "reviews": {
+    "eyebrow": "Customer Satisfaction",
+    "heading": "Why Customers Give VectorX 5 Stars",
+    "cta": { "label": "Get a Free Quote", "href": "/contact" },
+    "items": [
+      {
+        "name": "Jennifer M.",
+        "location": "Atlanta, GA",
+        "text": "Our specialist was on time, professional, and thorough. He explained exactly what he was treating and why. We haven't seen a single ant since. Highly recommend!"
+      },
+      {
+        "name": "David R.",
+        "location": "Charlotte, NC",
+        "text": "Signed up for the recurring service and it's been worth every penny. They come back between visits at no charge whenever we need them. True peace of mind."
+      },
+      {
+        "name": "Sandra K.",
+        "location": "Dallas, TX",
+        "text": "The termite inspection was incredibly detailed. Our specialist found early activity we never would have noticed and handled it fast. Fantastic customer service."
+      },
+      {
+        "name": "Michael T.",
+        "location": "Orlando, FL",
+        "text": "Mosquitoes used to ruin every summer evening in our backyard. After the seasonal treatment we can finally enjoy being outside again."
+      },
+      {
+        "name": "Priya S.",
+        "location": "Chicago, IL",
+        "text": "From scheduling to service, everything was seamless. The online account makes paying and rescheduling so easy. Five stars all the way."
+      }
+    ]
+  },
+  "pestLibrary": {
+    "backgroundImage": "/images/pest-library-bg.webp",
+    "eyebrow": "Identify and Protect",
+    "heading": "VectorX Begins With Science",
+    "cta": { "label": "Browse Full Pest Library", "href": "/pests" }
+  },
+  "preFooterCta": {
+    "eyebrow": "Get a quote today",
+    "heading": "Eliminate pests and prevent future problems.",
+    "body": "We are here for you 24 hours a day, 7 days a week."
+  }
+}

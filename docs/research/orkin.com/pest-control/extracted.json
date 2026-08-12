@@ -1,0 +1,147 @@
+{
+ "heroBg": "https://images.ctfassets.net/7bnun0x6hsse/5mUuLArGR6etdEDCA4Sm72/549a2e9afa4ac7954f07e11f75533f8b/An-Orkin-Pro-sealing-the-windows-outside-of-a-customer-s-home-1440x535-centered.jpg",
+ "pests": [
+  {
+   "label": "Ant Treatment",
+   "slug": "ants",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/32QlzgMIJoCNKChlBK4mGE/2f3397739cfb1dda6d844e4f4bde5808/Red_Fire_Ant_White_400x400.png"
+  },
+  {
+   "label": "Bed Bug Treatment",
+   "slug": "bed-bugs",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/GaypyiZ3xFjfj56DUQDs5/68481a20b9c1c232d6ffb51e41289410/Bedbug_White_400x400.png"
+  },
+  {
+   "label": "Beetle Treatment",
+   "slug": "beetles",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/dwsAtPawW1JNYJbvjbw6s/e6cf95db8de1ee30739e3c023ed7f89d/Carpet_Beetle_White_400x400.png"
+  },
+  {
+   "label": "Carpenter Ant Treatment",
+   "slug": "carpenter-ants",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/7gqFw1poxakU3b04iOthBz/d1bfd5d590adc90b02b21c4866ab85ea/Carpenter_Ant_White_400x400.png"
+  },
+  {
+   "label": "Centipede & Millipede Treatment",
+   "slug": "centipedes-and-millipedes",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/7JKv1eBqFUX4sm5JwlYtYA/086f1c0e97e33814a5db15c89e3c2b98/Centipede_White_400x400.png"
+  },
+  {
+   "label": "Cockroach Treatment",
+   "slug": "cockroaches",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/7HEkhRNLRTO1fU559TDu3r/509b3b93cfee46888197499b4b623e8f/German_Cockroach_White_400x400.png"
+  },
+  {
+   "label": "Fly Treatment",
+   "slug": "flies",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/5gzSKFfVPTpcuj9MD93rQa/d2cf7a0b624e23b7cfcec43eef5e64a5/Deer_Fly_White_400x400.png"
+  },
+  {
+   "label": "Cricket Treatment",
+   "slug": "crickets",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/6G4ATUVBqwsCSjHuRKI8GL/1f0f53337e1691e85ae5cafe9299d4af/Cricket_White_400x400.png"
+  },
+  {
+   "label": "Earwig Treatment",
+   "slug": "earwigs",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/6FWPvlyJXx06QvL9fmPKmQ/1e434ef73550262dd0eefed5ffd80b78/Earwig_White_400x400.png"
+  },
+  {
+   "label": "Flea Treatment",
+   "slug": "fleas",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/1TPOtH4JmiSkNFSNZ2xDQj/a36f42fd7e33f4090d8f6044881da00e/Flea_White_400x400.png"
+  },
+  {
+   "label": "Mite Treatment",
+   "slug": "mites",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/2AzR4gY2h7o8rAATjfdYWt/b2ff8c95889a42dd2afc7fd6da4c4cf0/Clover_Mite_White_400x400.png"
+  },
+  {
+   "label": "Mosquito Treatment",
+   "slug": "mosquitoes",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/6TOICT0R5jmQQBsMKv5Brt/e63c45c25ea384ad6bbdaec0df344d6e/Mosquito_White_400x400.png"
+  },
+  {
+   "label": "Moth Treatment",
+   "slug": "moths",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/13Vh7PxngGVrwliFdWA3J1/b59f8f5d35d7453d07074534e9adfe41/Moth_White_400x400.png"
+  },
+  {
+   "label": "Rodent Treatment",
+   "slug": "rodents",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/5fqWyEetZMjMBBBzfa7XLB/37f2b2f543964f0e6f20ca6b2047a1b6/House_Mouse_White_400x400.png"
+  },
+  {
+   "label": "Silverfish Treatment",
+   "slug": "silverfish",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/3hSIngJk65l2CKHvTona0Y/f5632d4b20d9971b4a69f39ba2c482a6/Silverfish_White_400x400.png"
+  },
+  {
+   "label": "Spider Treatment",
+   "slug": "spiders",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/2ggW8Y21rws5ehygSD7v5z/f16aab9bc108a14d290a196bd105e330/Hobo_Spider_White_400x400.png"
+  },
+  {
+   "label": "Stinging Pests Treatment",
+   "slug": "stinging-pests",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/ZoBbFFskyHLrYx8XhsD1z/44648c9791b1fc7a8b7ae441f209f56d/Wasp_White_400x400.png"
+  },
+  {
+   "label": "Stink Bug Treatment",
+   "slug": "stink-bugs",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/6Modl5wWYeMSkO6B9gWSVO/55a7067c5eac6deb5c53fb7a653d8d18/Stinkbug_White_400x400.png"
+  },
+  {
+   "label": "Termite Treatment",
+   "slug": "",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/5LII9XvIMgHoJDLWAWUt8m/afd56e100222ce080296d3ce53947f0d/Drywood_Termite_White_400x400.png"
+  },
+  {
+   "label": "Tick Treatment",
+   "slug": "ticks",
+   "icon": "https://images.ctfassets.net/7bnun0x6hsse/3AS5UsMa1TuhmmyrLwze07/d4564dc0ef2661012e445b47f8f1e4e4/Tick_White_400x400.png"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Inspect",
+   "desc": "We begin with a complete inside-and-out inspection of your home to identify active pests, potential problem areas, and any conditions that may attract future infestations."
+  },
+  {
+   "title": "Diagnose",
+   "desc": "Using expert training and industry‑leading tools, we identify the specific pests involved and determine the underlying factors, such as entry points, food sources, or moisture, that are driving activity."
+  },
+  {
+   "title": "Protect",
+   "desc": "We apply targeted treatments around the perimeter and interior of your home, remove accessible webs and nests, and use safe extermination methods to eliminate pests while keeping your household protected."
+  },
+  {
+   "title": "Monitor",
+   "desc": "We install pest monitors in high‑risk areas like kitchens, bathrooms, utility rooms, and garages to track ongoing pest activity and help provide year‑round prevention."
+  },
+  {
+   "title": "Report",
+   "desc": "After every visit, we provide a clear, detailed pest control service report that outlines what we found, what we treated, and recommendations to help keep pests away."
+  }
+ ],
+ "guarantee": {
+  "image": "https://images.ctfassets.net/7bnun0x6hsse/4FUSAA1Ort3erJ6LvgX8Ag/e75ba5e3aa4a06560d848cb04eec44e3/TheOrkinGuarantee_ProPhoto0923.png",
+  "cta": "Learn more about the Orkin Guarantee for home and business",
+  "ctaSlug": "the-orkin-guarantee",
+  "desc": "With free touch-up visits and a money back guarantee, keeping your home and business safe and providing peace of mind is what we do best.",
+  "stats": [
+   [
+    "125+",
+    "Years in Business"
+   ],
+   [
+    "400+",
+    "Locations Worldwide"
+   ],
+   [
+    "160",
+    "Hours of Training"
+   ]
+  ]
+ }
+}

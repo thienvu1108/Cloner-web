@@ -1,0 +1,31 @@
+{
+ "__typename": "LandingHero",
+ "sys": {
+  "id": "74HPS0vqjnuRMM1ongC4xp",
+  "__typename": "Sys"
+ },
+ "heroImage": null,
+ "backgroundImageMobile": null,
+ "foregroundImage": null,
+ "foregroundImageMobile": null,
+ "heroVideo": null,
+ "contentCollection": {
+  "items": [],
+  "__typename": "LandingHeroContentCollection"
+ },
+ "headline": "Home Pest Control",
+ "headlineColor": null,
+ "desciptionText": null,
+ "hideShare": false,
+ "theme": "black",
+ "backgroundImageAlt": null,
+ "heroImageAlt": "An Orkin Pro sealing the windows outside of a customer's home",
+ "variant": "centered",
+ "suppressedHeader": null,
+ "backgroundImage": {
+  "__typename": "Asset",
+  "url": "https://images.ctfassets.net/7bnun0x6hsse/5mUuLArGR6etdEDCA4Sm72/549a2e9afa4ac7954f07e11f75533f8b/An-Orkin-Pro-sealing-the-windows-outside-of-a-customer-s-home-1440x535-centered.jpg",
+  "width": 1440,
+  "height": 535
+ }
+}

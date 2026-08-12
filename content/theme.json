@@ -1,0 +1,26 @@
+{
+  "colors": {
+    "brand": "#cc092f",
+    "brandDark": "#aa0021",
+    "ink": "#231f20",
+    "khaki": "#f2eee4",
+    "greySection": "#efeff0",
+    "background": "#ffffff",
+    "foreground": "#231f20",
+    "border": "#d8d6d2",
+    "input": "#bcbec0",
+    "muted": "#efeff0",
+    "mutedForeground": "#5f5b5c"
+  },
+  "fonts": {
+    "heading": "Oswald",
+    "body": "Hanken Grotesk"
+  },
+  "typography": {
+    "headingWeight": 700,
+    "headingLetterSpacing": "0em",
+    "headingUppercase": true,
+    "baseScale": 1
+  },
+  "radius": "0.625rem"
+}

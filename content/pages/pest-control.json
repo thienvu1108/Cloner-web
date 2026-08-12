@@ -1,0 +1,119 @@
+{
+  "seo": {
+    "title": "Home Pest Control & Treatment Services | VectorX",
+    "description": "VectorX offers targeted treatments for the most common household pests. With expert training and advanced technology, your specialist tackles current infestations and helps prevent future ones."
+  },
+  "hero": {
+    "backgroundImage": "/images/pest-control/hero-bg.webp",
+    "imageAlt": "A VectorX specialist sealing the windows outside of a customer's home",
+    "breadcrumbLabel": "Pest Control",
+    "heading": "Home Pest Control"
+  },
+  "intro": {
+    "eyebrow": "Pest Problem? We Can Help.",
+    "heading": "Targeted Treatments for the Most Common Household Pests",
+    "subheading": "Don't let pests take over your home",
+    "body": "With expert training and advanced technology, your VectorX specialist will look for conditions that invite pests and then tackle current infestations."
+  },
+  "pests": [
+    { "label": "Ant Treatment", "href": "/pest-control/ants", "icon": "/images/pest-control/pest-ants.png" },
+    { "label": "Bed Bug Treatment", "href": "/pest-control/bed-bugs", "icon": "/images/pest-control/pest-bed-bugs.png" },
+    { "label": "Beetle Treatment", "href": "/pest-control/beetles", "icon": "/images/pest-control/pest-beetles.png" },
+    { "label": "Carpenter Ant Treatment", "href": "/pest-control/carpenter-ants", "icon": "/images/pest-control/pest-carpenter-ants.png" },
+    { "label": "Centipede & Millipede Treatment", "href": "/pest-control/centipedes-and-millipedes", "icon": "/images/pest-control/pest-centipedes-and-millipedes.png" },
+    { "label": "Cockroach Treatment", "href": "/pest-control/cockroaches", "icon": "/images/pest-control/pest-cockroaches.png" },
+    { "label": "Fly Treatment", "href": "/pest-control/flies", "icon": "/images/pest-control/pest-flies.png" },
+    { "label": "Cricket Treatment", "href": "/pest-control/crickets", "icon": "/images/pest-control/pest-crickets.png" },
+    { "label": "Earwig Treatment", "href": "/pest-control/earwigs", "icon": "/images/pest-control/pest-earwigs.png" },
+    { "label": "Flea Treatment", "href": "/pest-control/fleas", "icon": "/images/pest-control/pest-fleas.png" },
+    { "label": "Mite Treatment", "href": "/pest-control/mites", "icon": "/images/pest-control/pest-mites.png" },
+    { "label": "Mosquito Treatment", "href": "/pest-control/mosquitoes", "icon": "/images/pest-control/pest-mosquitoes.png" },
+    { "label": "Moth Treatment", "href": "/pest-control/moths", "icon": "/images/pest-control/pest-moths.png" },
+    { "label": "Rodent Treatment", "href": "/pest-control/rodents", "icon": "/images/pest-control/pest-rodents.png" },
+    { "label": "Silverfish Treatment", "href": "/pest-control/silverfish", "icon": "/images/pest-control/pest-silverfish.png" },
+    { "label": "Spider Treatment", "href": "/pest-control/spiders", "icon": "/images/pest-control/pest-spiders.png" },
+    { "label": "Stinging Pests Treatment", "href": "/pest-control/stinging-pests", "icon": "/images/pest-control/pest-stinging-pests.png" },
+    { "label": "Stink Bug Treatment", "href": "/pest-control/stink-bugs", "icon": "/images/pest-control/pest-stink-bugs.png" },
+    { "label": "Termite Treatment", "href": "/termite-control", "icon": "/images/pest-control/pest-termite-treatment.png" },
+    { "label": "Tick Treatment", "href": "/pest-control/ticks", "icon": "/images/pest-control/pest-ticks.png" }
+  ],
+  "whatToExpect": {
+    "image": "/images/pest-control/what-to-expect.webp",
+    "imageAlt": "A woman and child relaxing in their living room",
+    "eyebrow": "The VectorX Experience",
+    "heading": "What To Expect From VectorX Pest Control",
+    "body": "We use the latest science and technology to help protect your home with a tailored plan suited to your needs.",
+    "cta": { "label": "Get a Free Quote", "href": "/contact" }
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "heading": "The VectorX Process",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Inspect",
+        "desc": "We begin with a complete inside-and-out inspection of your home to identify active pests, potential problem areas, and any conditions that may attract future infestations."
+      },
+      {
+        "num": "02",
+        "title": "Diagnose",
+        "desc": "Using expert training and industry-leading tools, we identify the specific pests involved and determine the underlying factors, such as entry points, food sources, or moisture, that are driving activity."
+      },
+      {
+        "num": "03",
+        "title": "Protect",
+        "desc": "We apply targeted treatments around the perimeter and interior of your home, remove accessible webs and nests, and use safe extermination methods to eliminate pests while keeping your household protected."
+      },
+      {
+        "num": "04",
+        "title": "Monitor",
+        "desc": "We install pest monitors in high-risk areas like kitchens, bathrooms, utility rooms, and garages to track ongoing pest activity and help provide year-round prevention."
+      },
+      {
+        "num": "05",
+        "title": "Report",
+        "desc": "After every visit, we provide a clear, detailed pest control service report that outlines what we found, what we treated, and recommendations to help keep pests away."
+      }
+    ]
+  },
+  "guarantee": {
+    "eyebrow": "The VectorX Guarantee",
+    "headline": "Your Satisfaction Guaranteed — or Your Money Back",
+    "description": "With free touch-up visits and a money back guarantee, keeping your home and business safe and providing peace of mind is what we do best.",
+    "image": "/images/pest-control/guarantee-pro.webp",
+    "cta": {
+      "label": "Learn more about the VectorX Guarantee",
+      "href": "/guarantee"
+    },
+    "stats": [
+      { "value": "20+", "label": "Years in Business" },
+      { "value": "50+", "label": "Locations Served" },
+      { "value": "160", "label": "Hours of Training" }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "How much is a VectorX home inspection?",
+        "answer": "Our goal is to give each customer a customized plan that takes the home, problem, and surrounding environment into consideration. In short, prices will vary based on the infestation. Contact your local VectorX branch office for a quote."
+      },
+      {
+        "question": "Does VectorX give free inspections?",
+        "answer": "We do not give free inspections, but you can get a quote with no obligation. Call us and a team member will be in touch with quotes as soon as possible."
+      },
+      {
+        "question": "How much does pest control cost?",
+        "answer": "Pest control varies by the degree of infestation plus its surrounding environment, so it's best to contact your local VectorX branch office for pricing. Your local office will be familiar with the landscape and can consider your unique pricing needs."
+      },
+      {
+        "question": "Why are there dead bugs after pest treatment?",
+        "answer": "Yes, it is normal (and even good news!) to see dead bugs showing up several days after treatment. That means the pest control is working."
+      },
+      {
+        "question": "How does VectorX treat bed bugs?",
+        "answer": "Bed bug treatments are very involved and often involve a variety of treatment products. A VectorX bed bug specialist will conduct a thorough inspection of your home, and then provide a customized solution for your problem. Depending on your unique situation, bed bug control can include conventional treatments with pesticides or heat treatments."
+      }
+    ]
+  }
+}

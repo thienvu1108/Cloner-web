@@ -1,0 +1,102 @@
+{
+ "sys": {
+  "id": "3VrOaopi1RGDMNQoBzz8L5",
+  "__typename": "Sys"
+ },
+ "__typename": "HomeHero",
+ "isCommercial": false,
+ "quoteLabel": "Get a personalized quote today.",
+ "headline1": "The",
+ "headline2": "Orkin Pros.",
+ "headline3List": [
+  "The best in"
+ ],
+ "headline4List": [
+  "Pests.™",
+  "Termites.",
+  "Ants.",
+  "Mosquitoes.",
+  "Cockroaches.",
+  "Bed Bugs.",
+  "Flies.",
+  "Rodents."
+ ],
+ "theme": "Full Width Background",
+ "slideDuration": "5000",
+ "quoteCtaMobile": {
+  "__typename": "Link",
+  "sys": {
+   "id": "10iZg40IGmaoXsZHCOpoTT",
+   "__typename": "Sys"
+  },
+  "internalReference": null,
+  "title": "Home Hero Mobile CTA",
+  "label": "Call 877-819-5061",
+  "internalLink": "tel:877-819-5061",
+  "externalLink": null,
+  "icon": null
+ },
+ "mediaMobile": {
+  "__typename": "Asset",
+  "url": "https://images.ctfassets.net/7bnun0x6hsse/2DKhUBOs86YtNtcdxK6UMY/9e0e0ad36ee94e2e2494a0ec6b69cde7/Mobile-OrkinStill.webp",
+  "description": "An Orkin Pro inspecting for termites in customers- front yard while they stand on their porch"
+ },
+ "mediaCollection": {
+  "__typename": "AssetCollection",
+  "items": [
+   {
+    "sys": {
+     "id": "6XwtuH2nI9Zb4lAVyJgLYc",
+     "__typename": "Sys"
+    },
+    "__typename": "Asset",
+    "url": "https://images.ctfassets.net/7bnun0x6hsse/6XwtuH2nI9Zb4lAVyJgLYc/6dcf8fd95b49d173d6aa77965441b391/An_Orkin_Pro_inspecting_for_termites_in_customers-_front_yard_while_they_stand_on_their_porch.jpg",
+    "width": 1400,
+    "height": 719,
+    "title": "An Orkin Pro inspecting for termites in customers- front yard while they stand on their porch",
+    "description": "An Orkin Pro inspecting for termites in customers- front yard while they stand on their porch"
+   },
+   {
+    "sys": {
+     "id": "4xOmvwbYIdQh0nrcXDvzcT",
+     "__typename": "Sys"
+    },
+    "__typename": "Asset",
+    "url": "https://images.ctfassets.net/7bnun0x6hsse/4xOmvwbYIdQh0nrcXDvzcT/4badf01e319d6a70e6541c7ce84aeb28/An-Orkin-Pro-inspecting-for-rodents-with-a-flashlight-in-the-basement-of-a-customers-home.jpg",
+    "width": 1400,
+    "height": 535,
+    "title": "An-Orkin-Pro-inspecting-for-rodents-with-a-flashlight-in-the-basement-of-a-customers-home",
+    "description": "An Orkin Pro inspecting for rodents with a flashlight in the basement of a customers home"
+   },
+   {
+    "sys": {
+     "id": "2oYHq1NowUgH6t5OBeTYrk",
+     "__typename": "Sys"
+    },
+    "__typename": "Asset",
+    "url": "https://images.ctfassets.net/7bnun0x6hsse/2oYHq1NowUgH6t5OBeTYrk/98fd4142fb19a013eb26f99dcab87194/An-Orkin-Pro-greeting-a-customer-at-her-front-door.jpg",
+    "width": 1400,
+    "height": 535,
+    "title": "An-Orkin-Pro-greeting-a-customer-at-her-front-door",
+    "description": "An Orkin Pro greeting a customer at her front door"
+   }
+  ]
+ },
+ "quoteCta": {
+  "__typename": "Link",
+  "sys": {
+   "id": "5LkXk27V2NjJ53PBgwANy6",
+   "__typename": "Sys"
+  },
+  "title": "Lead Capture Residential: Get a Free Quote",
+  "label": "Get a Free Quote",
+  "internalLink": null,
+  "externalLink": null,
+  "icon": null,
+  "internalReference": {
+   "__typename": "Page",
+   "slug": "free-pest-control-estimate",
+   "path": "/"
+  }
+ }
+}
