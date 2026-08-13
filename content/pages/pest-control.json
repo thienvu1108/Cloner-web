@@ -1,11 +1,11 @@
 {
   "seo": {
-    "title": "Home Pest Control & Treatment Services | VectorX",
-    "description": "VectorX offers targeted treatments for the most common household pests. With expert training and advanced technology, your specialist tackles current infestations and helps prevent future ones."
+    "title": "Dịch vụ Kiểm soát và Xử lý Côn trùng tại Nhà | VectorX",
+    "description": "VectorX cung cấp các phương pháp xử lý chuyên biệt cho các loại côn trùng gây hại phổ biến nhất trong nhà. Với đội ngũ chuyên gia được đào tạo bài bản và công nghệ tiên tiến, chuyên gia của chúng tôi sẽ xử lý các ổ dịch hiện tại và giúp ngăn ngừa sự xuất hiện của chúng trong tương lai.\n"
   },
   "hero": {
     "backgroundImage": "/images/pest-control/hero-bg.webp",
-    "imageAlt": "A VectorX specialist sealing the windows outside of a customer's home",
+    "imageAlt": "Một chuyên gia của VectorX đang thực hiện niêm phong các cửa sổ ở bên ngoài nhà khách hàng.",
     "breadcrumbLabel": "Pest Control",
     "heading": "Home Pest Control"
   },
@@ -16,26 +16,106 @@
     "body": "With expert training and advanced technology, your VectorX specialist will look for conditions that invite pests and then tackle current infestations."
   },
   "pests": [
-    { "label": "Ant Treatment", "href": "/pest-control/ants", "icon": "/images/pest-control/pest-ants.png" },
-    { "label": "Bed Bug Treatment", "href": "/pest-control/bed-bugs", "icon": "/images/pest-control/pest-bed-bugs.png" },
-    { "label": "Beetle Treatment", "href": "/pest-control/beetles", "icon": "/images/pest-control/pest-beetles.png" },
-    { "label": "Carpenter Ant Treatment", "href": "/pest-control/carpenter-ants", "icon": "/images/pest-control/pest-carpenter-ants.png" },
-    { "label": "Centipede & Millipede Treatment", "href": "/pest-control/centipedes-and-millipedes", "icon": "/images/pest-control/pest-centipedes-and-millipedes.png" },
-    { "label": "Cockroach Treatment", "href": "/pest-control/cockroaches", "icon": "/images/pest-control/pest-cockroaches.png" },
-    { "label": "Fly Treatment", "href": "/pest-control/flies", "icon": "/images/pest-control/pest-flies.png" },
-    { "label": "Cricket Treatment", "href": "/pest-control/crickets", "icon": "/images/pest-control/pest-crickets.png" },
-    { "label": "Earwig Treatment", "href": "/pest-control/earwigs", "icon": "/images/pest-control/pest-earwigs.png" },
-    { "label": "Flea Treatment", "href": "/pest-control/fleas", "icon": "/images/pest-control/pest-fleas.png" },
-    { "label": "Mite Treatment", "href": "/pest-control/mites", "icon": "/images/pest-control/pest-mites.png" },
-    { "label": "Mosquito Treatment", "href": "/pest-control/mosquitoes", "icon": "/images/pest-control/pest-mosquitoes.png" },
-    { "label": "Moth Treatment", "href": "/pest-control/moths", "icon": "/images/pest-control/pest-moths.png" },
-    { "label": "Rodent Treatment", "href": "/pest-control/rodents", "icon": "/images/pest-control/pest-rodents.png" },
-    { "label": "Silverfish Treatment", "href": "/pest-control/silverfish", "icon": "/images/pest-control/pest-silverfish.png" },
-    { "label": "Spider Treatment", "href": "/pest-control/spiders", "icon": "/images/pest-control/pest-spiders.png" },
-    { "label": "Stinging Pests Treatment", "href": "/pest-control/stinging-pests", "icon": "/images/pest-control/pest-stinging-pests.png" },
-    { "label": "Stink Bug Treatment", "href": "/pest-control/stink-bugs", "icon": "/images/pest-control/pest-stink-bugs.png" },
-    { "label": "Termite Treatment", "href": "/termite-control", "icon": "/images/pest-control/pest-termite-treatment.png" },
-    { "label": "Tick Treatment", "href": "/pest-control/ticks", "icon": "/images/pest-control/pest-ticks.png" }
+    {
+      "label": "Ant Treatment",
+      "href": "/pest-control/ants",
+      "icon": "/images/pest-control/pest-ants.png"
+    },
+    {
+      "label": "Bed Bug Treatment",
+      "href": "/pest-control/bed-bugs",
+      "icon": "/images/pest-control/pest-bed-bugs.png"
+    },
+    {
+      "label": "Beetle Treatment",
+      "href": "/pest-control/beetles",
+      "icon": "/images/pest-control/pest-beetles.png"
+    },
+    {
+      "label": "Carpenter Ant Treatment",
+      "href": "/pest-control/carpenter-ants",
+      "icon": "/images/pest-control/pest-carpenter-ants.png"
+    },
+    {
+      "label": "Centipede & Millipede Treatment",
+      "href": "/pest-control/centipedes-and-millipedes",
+      "icon": "/images/pest-control/pest-centipedes-and-millipedes.png"
+    },
+    {
+      "label": "Cockroach Treatment",
+      "href": "/pest-control/cockroaches",
+      "icon": "/images/pest-control/pest-cockroaches.png"
+    },
+    {
+      "label": "Fly Treatment",
+      "href": "/pest-control/flies",
+      "icon": "/images/pest-control/pest-flies.png"
+    },
+    {
+      "label": "Cricket Treatment",
+      "href": "/pest-control/crickets",
+      "icon": "/images/pest-control/pest-crickets.png"
+    },
+    {
+      "label": "Earwig Treatment",
+      "href": "/pest-control/earwigs",
+      "icon": "/images/pest-control/pest-earwigs.png"
+    },
+    {
+      "label": "Flea Treatment",
+      "href": "/pest-control/fleas",
+      "icon": "/images/pest-control/pest-fleas.png"
+    },
+    {
+      "label": "Mite Treatment",
+      "href": "/pest-control/mites",
+      "icon": "/images/pest-control/pest-mites.png"
+    },
+    {
+      "label": "Mosquito Treatment",
+      "href": "/pest-control/mosquitoes",
+      "icon": "/images/pest-control/pest-mosquitoes.png"
+    },
+    {
+      "label": "Moth Treatment",
+      "href": "/pest-control/moths",
+      "icon": "/images/pest-control/pest-moths.png"
+    },
+    {
+      "label": "Rodent Treatment",
+      "href": "/pest-control/rodents",
+      "icon": "/images/pest-control/pest-rodents.png"
+    },
+    {
+      "label": "Silverfish Treatment",
+      "href": "/pest-control/silverfish",
+      "icon": "/images/pest-control/pest-silverfish.png"
+    },
+    {
+      "label": "Spider Treatment",
+      "href": "/pest-control/spiders",
+      "icon": "/images/pest-control/pest-spiders.png"
+    },
+    {
+      "label": "Stinging Pests Treatment",
+      "href": "/pest-control/stinging-pests",
+      "icon": "/images/pest-control/pest-stinging-pests.png"
+    },
+    {
+      "label": "Stink Bug Treatment",
+      "href": "/pest-control/stink-bugs",
+      "icon": "/images/pest-control/pest-stink-bugs.png"
+    },
+    {
+      "label": "Termite Treatment",
+      "href": "/termite-control",
+      "icon": "/images/pest-control/pest-termite-treatment.png"
+    },
+    {
+      "label": "Tick Treatment",
+      "href": "/pest-control/ticks",
+      "icon": "/images/pest-control/pest-ticks.png"
+    }
   ],
   "whatToExpect": {
     "image": "/images/pest-control/what-to-expect.webp",
@@ -43,7 +123,10 @@
     "eyebrow": "The VectorX Experience",
     "heading": "What To Expect From VectorX Pest Control",
     "body": "We use the latest science and technology to help protect your home with a tailored plan suited to your needs.",
-    "cta": { "label": "Get a Free Quote", "href": "/contact" }
+    "cta": {
+      "label": "Get a Free Quote",
+      "href": "/contact"
+    }
   },
   "process": {
     "eyebrow": "How We Work",
@@ -86,9 +169,18 @@
       "href": "/guarantee"
     },
     "stats": [
-      { "value": "20+", "label": "Years in Business" },
-      { "value": "50+", "label": "Locations Served" },
-      { "value": "160", "label": "Hours of Training" }
+      {
+        "value": "20+",
+        "label": "Years in Business"
+      },
+      {
+        "value": "50+",
+        "label": "Locations Served"
+      },
+      {
+        "value": "160",
+        "label": "Hours of Training"
+      }
     ]
   },
   "faq": {

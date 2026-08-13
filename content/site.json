@@ -9,21 +9,48 @@
     "tel": "tel:19001234"
   },
   "primaryCta": {
-    "label": "Get a Free Quote",
+    "label": "Nhận báo giá Miễn phní",
     "href": "/contact"
   },
   "topBar": [
-    { "label": "Find My Branch", "href": "/branches" },
-    { "label": "Contact Us", "href": "/contact" },
-    { "label": "My Account", "href": "/my-account" }
+    {
+      "label": "Find My Branch",
+      "href": "/branches"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    {
+      "label": "My Account",
+      "href": "/my-account"
+    }
   ],
   "primaryNav": [
-    { "label": "Pest Control", "href": "/pest-control" },
-    { "label": "Termite Control", "href": "/termite-control" },
-    { "label": "Home Services", "href": "/home-services" },
-    { "label": "Pest Library", "href": "/pests" },
-    { "label": "Why VectorX", "href": "/why-vectorx" },
-    { "label": "Blog", "href": "/blog" }
+    {
+      "label": "Pest Control",
+      "href": "/pest-control"
+    },
+    {
+      "label": "Termite Control",
+      "href": "/termite-control"
+    },
+    {
+      "label": "Home Services",
+      "href": "/home-services"
+    },
+    {
+      "label": "Pest Library",
+      "href": "/pests"
+    },
+    {
+      "label": "Why VectorX",
+      "href": "/why-vectorx"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog"
+    }
   ],
   "footer": {
     "tagline": "PRECISION PEST CONTROL.",
@@ -32,52 +59,123 @@
       {
         "heading": "Services",
         "links": [
-          { "label": "Pest Control", "href": "/pest-control" },
-          { "label": "Termite Control", "href": "/termite-control" },
-          { "label": "Home Services", "href": "/home-services" }
+          {
+            "label": "Pest Control",
+            "href": "/pest-control"
+          },
+          {
+            "label": "Termite Control",
+            "href": "/termite-control"
+          },
+          {
+            "label": "Home Services",
+            "href": "/home-services"
+          }
         ]
       },
       {
         "heading": "Pest Library",
-        "links": [{ "label": "Browse All Pests", "href": "/pests" }]
+        "links": [
+          {
+            "label": "Browse All Pests",
+            "href": "/pests"
+          }
+        ]
       },
       {
         "heading": "Company",
         "links": [
-          { "label": "About Us", "href": "/why-vectorx" },
-          { "label": "Expert Training", "href": "/why-vectorx/training" },
-          { "label": "Environmental Responsibility", "href": "/why-vectorx/environment" },
-          { "label": "Blog", "href": "/blog" },
-          { "label": "Careers", "href": "/careers" },
-          { "label": "FAQ", "href": "/faq" }
+          {
+            "label": "About Us",
+            "href": "/why-vectorx"
+          },
+          {
+            "label": "Expert Training",
+            "href": "/why-vectorx/training"
+          },
+          {
+            "label": "Environmental Responsibility",
+            "href": "/why-vectorx/environment"
+          },
+          {
+            "label": "Blog",
+            "href": "/blog"
+          },
+          {
+            "label": "Careers",
+            "href": "/careers"
+          },
+          {
+            "label": "FAQ",
+            "href": "/faq"
+          }
         ]
       },
       {
         "heading": "Support",
         "links": [
-          { "label": "My Account", "href": "/my-account" },
-          { "label": "Pay Bill", "href": "/my-account/pay-bill" },
-          { "label": "Find My Branch", "href": "/branches" },
-          { "label": "Contact Us", "href": "/contact" }
+          {
+            "label": "My Account",
+            "href": "/my-account"
+          },
+          {
+            "label": "Pay Bill",
+            "href": "/my-account/pay-bill"
+          },
+          {
+            "label": "Find My Branch",
+            "href": "/branches"
+          },
+          {
+            "label": "Contact Us",
+            "href": "/contact"
+          }
         ]
       }
     ],
     "utility": [
-      { "label": "Terms of Use", "href": "/terms-of-use" },
-      { "label": "Privacy", "href": "/privacy" },
-      { "label": "Accessibility Statement", "href": "/accessibility" },
-      { "label": "Sitemap", "href": "/sitemap" }
+      {
+        "label": "Terms of Use",
+        "href": "/terms-of-use"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy"
+      },
+      {
+        "label": "Accessibility Statement",
+        "href": "/accessibility"
+      },
+      {
+        "label": "Sitemap",
+        "href": "/sitemap"
+      }
     ],
     "social": [
-      { "label": "Facebook", "href": "https://facebook.com/" },
-      { "label": "Instagram", "href": "https://instagram.com/" },
-      { "label": "Youtube", "href": "https://youtube.com/" },
-      { "label": "TikTok", "href": "https://tiktok.com/" },
-      { "label": "LinkedIn", "href": "https://linkedin.com/" }
+      {
+        "label": "Facebook",
+        "href": "https://facebook.com/"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://instagram.com/"
+      },
+      {
+        "label": "Youtube",
+        "href": "https://youtube.com/"
+      },
+      {
+        "label": "TikTok",
+        "href": "https://tiktok.com/"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://linkedin.com/"
+      }
     ]
   },
   "seo": {
-    "title": "VectorX — Pest Control & Termite Treatment Services",
-    "description": "VectorX delivers targeted pest control and termite treatment for homes and businesses, backed by trained specialists and a satisfaction guarantee."
+    "title": "VectorX — Dịch vụ Kiểm soát Côn trùng & Xử lý Mối",
+    "description": "VectorX cung cấp dịch vụ kiểm soát côn trùng và xử lý mối chuyên biệt cho nhà ở và doanh nghiệp, được thực hiện bởi đội ngũ chuyên gia đã qua đào tạo cùng cam kết đảm bảo sự hài lòng."
   }
 }
